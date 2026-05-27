@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "slug": "i18n-testing-catching-missing-translations",
+  "step": "created",
+  "completed_specs": [],
+  "pending_specs": ["i18n-config", "missing-key-component", "locale-files", "playwright-missing-key-test"],
+  "created_at": "2026-05-27T16:15:07Z",
+  "updated_at": "2026-05-27T16:15:07Z"
+}
