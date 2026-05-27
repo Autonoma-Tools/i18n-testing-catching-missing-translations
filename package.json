@@ -1,0 +1,17 @@
+{
+  "name": "i18n-testing-catching-missing-translations",
+  "version": "0.1.0",
+  "description": "Companion code for the Autonoma blog post 'i18n Testing: Catching Missing Translations Automatically'.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "playwright test"
+  },
+  "dependencies": {
+    "next-i18next": "^15.4.2",
+    "react": "^18.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1"
+  }
+}

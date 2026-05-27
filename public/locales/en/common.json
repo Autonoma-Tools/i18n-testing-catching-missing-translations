@@ -1,0 +1,8 @@
+{
+  "checkout": {
+    "button": {
+      "submit": "Submit Order"
+    }
+  },
+  "greeting": "Welcome"
+}
